@@ -13,6 +13,7 @@
 1. [**Install FTP Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-FTP-Server-on-Raspberry-Pi)
 1. [**Install Samba Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-Samba-Server-on-Raspberry-Pi)
 1. [**Mount USB Flash Disk**](https://github.com/ajumalp/rpi-nas/wiki/Mount-USB-Flash-Disk-On-Raspberry-Pi)
+1. [**Install SVN Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-SVN-Server)
 
 ***
 
