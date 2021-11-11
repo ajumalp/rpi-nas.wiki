@@ -1,0 +1,5 @@
+ - [Click here to watch video :point_right:](https://youtu.be/yeghvogIVsM?t=249)
+ - Once the Raspberry Pi is connected to your WiFi network, you need to find the IP Address of your Rspberry Pi to send SSH commands. 
+ - You can either find this out from your router or you can use any software to find out. 
+ - I used WakeMeOnLan software for this. 
+ - If you want, you can download it from [here](https://www.nirsoft.net/utils/wake_on_lan.html)
