@@ -7,6 +7,7 @@
 1. [Find Raspberry Pi IP Address](https://github.com/ajumalp/rpi-nas/wiki/Find-Raspberry-Pi-IP-Address)
 1. [Installing Software](https://github.com/ajumalp/rpi-nas/wiki/Installing-Softwares-on-Raspberry-Pi)
 1. [Install Apache Server](https://github.com/ajumalp/rpi-nas/wiki/Install-Apache-Server-on-Raspberry-Pi)
+1. [Install PHP](https://github.com/ajumalp/rpi-nas/wiki/Install-PHP-on-Raspberry-Pi)
 
 ***
 
