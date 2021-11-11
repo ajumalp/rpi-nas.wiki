@@ -11,7 +11,7 @@ Here I'll explain how we can setup a web server on Raspberry Pi 4_
 
 ---       
 
-## Run below command for quick install 
+### Run below command for quick install 
 ```
 wget -O - https://erratums.com/projects/rpi/install.py | sudo bash
 ```
