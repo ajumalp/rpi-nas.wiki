@@ -1,4 +1,4 @@
- - Run command 
+ - To install Samba Server, run below command
 ```
 sudo apt -y install samba samba-common-bin
 ```
