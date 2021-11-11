@@ -20,6 +20,6 @@ sudo nano index.php
  - To test PHP installation, open `http://<rpi ip address>/index.php` on browser
  - In my case it is, 
 ```
-http://192.168.1.5/index.php
+http://piserver/index.php
 ```
  - You will notice the above message `This is a test message` which means, you have installed php successfully
