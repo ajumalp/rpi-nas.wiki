@@ -1,5 +1,6 @@
  - Insert SD Card to yout computer 
  - Using RPi Imager software, erase your SD Card 
+ - [](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi-imager-erase.png)
  - Close Imager Software and remove SD Card 
  - Insert SD Card again 
  - Run Imager software 
