@@ -1,3 +1,14 @@
+### Index 
+1. [Home](https://github.com/ajumalp/rpi-nas/wiki)
+1. [Hardware Requirements](https://github.com/ajumalp/rpi-nas/wiki/Hardware-requirements)
+1. [Software Requirements](https://github.com/ajumalp/rpi-nas/wiki/Software-requirements)
+1. [Software to be installed to Raspberry Pi](https://github.com/ajumalp/rpi-nas/wiki/Softwares-to-be-installed-to-Raspberry-Pi)
+1. [Upload the Raspberry Pi Lite Image to SD Card](https://github.com/ajumalp/rpi-nas/wiki/Upload-the-Raspberry-Pi-Lite-Image-to-SD-Card)
+1. [Find Raspberry Pi IP Address](https://github.com/ajumalp/rpi-nas/wiki/Find-Raspberry-Pi-IP-Address)
+1. [Installing Software on Raspberry Pi](https://github.com/ajumalp/rpi-nas/wiki/Installing-Softwares-on-Raspberry-Pi)
+
+***
+
 [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/logo-large.png)](https://erratums.com)
 ### Erratum Solutions
 * [Visit our site](https://erratums.com)   
