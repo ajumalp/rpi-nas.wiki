@@ -1,0 +1,9 @@
+ - Insert SD Card to yout computer 
+ - Using RPi Imager software, erase your SD Card 
+ - Close Imager Software and remove SD Card 
+ - Insert SD Card again 
+ - Run Imager software 
+ - Click Choose OS and select custom OS and browse the above downloaded Raspberry Pi Lite OS 
+ - Choose your SD Card and hit **Write** button to upload the OS to SD Card
+ - Once the OS is uploaded, your SD Card will be removed automatically 
+ - Close the Imager software 
