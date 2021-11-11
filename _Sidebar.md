@@ -15,7 +15,7 @@
 ***
 
 [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/logo-large.png)](https://erratums.com)
-### from Erratum Solutions
+### Erratum Solutions
 * [Visit our site](https://erratums.com)   
 * [Integrated Management System](https://ims.esapps.in)
 ### Social Media   
