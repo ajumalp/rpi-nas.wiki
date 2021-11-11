@@ -1,10 +1,11 @@
  - Insert SD Card to yout computer 
  - Using RPi Imager software, erase your SD Card 
- - [](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi-imager-erase.png)
+ - ![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi-imager-erase.png)
  - Close Imager Software and remove SD Card 
  - Insert SD Card again 
  - Run Imager software 
- - Click Choose OS and select custom OS and browse the above downloaded Raspberry Pi Lite OS 
+ - Select Raspberry Pi OS Lite 
+ - ![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi-imager-erase.png)
  - Choose your SD Card and hit **Write** button to upload the OS to SD Card
  - Once the OS is uploaded, your SD Card will be removed automatically 
  - Close the Imager software 
