@@ -30,5 +30,5 @@ UUID=18A9-9943 /media/usb vfat auto,nofail,noatime,users,rw,uid=pi,gid=pi 0 0
  - **An Extra Note About File Systems**. In the examples above I specified “vfat” as the file system of the device as it was formatted as FAT32. If you need to change the file system replace references of “vfat” with “ntfs-3g”, “ext3” or “ext4”.
  - If you are using NTFS you will also need to install the following package 
 ```
-sudo apt-get install ntfs-3g
+sudo apt -y install ntfs-3g
 ```
