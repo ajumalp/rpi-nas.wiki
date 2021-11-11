@@ -1,0 +1,4 @@
+### Hardware requirements
+|[![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/raspberry-pi-4.png)](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-8gb)|[![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi%20case.png)](https://www.amazon.in/gp/product/B082ZQSHFZ/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)|[![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi%204%20power%20supply.jpg)](https://www.thingbits.in/products/raspberry-pi-official-15w-usb-c-power-supply-for-pi-4)|[![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi%20sd%20card.jpg)](https://www.amazon.in/gp/product/B06Y63B51W/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)|
+|-|-|-|-|
+|Raspberry Pi 4|RPi 4 Case|Official Power Supply|Samsung 32GB SD Card|
