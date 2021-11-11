@@ -10,6 +10,7 @@
 1. [Install PHP](https://github.com/ajumalp/rpi-nas/wiki/Install-PHP-on-Raspberry-Pi)
 1. [Install MySQL Server](https://github.com/ajumalp/rpi-nas/wiki/Install-MySQL-Server-on-Raspberry-Pi)
 1. [Install PHPMyAdmin](https://github.com/ajumalp/rpi-nas/wiki/Install-PHPMyAdmin-on-Raspberry-Pi)
+1. [Install FTP Server](https://github.com/ajumalp/rpi-nas/wiki/Install-FTP-Server-on-Raspberry-Pi)
 
 ***
 
