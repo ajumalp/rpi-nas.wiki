@@ -9,6 +9,7 @@
  - Press `Ctrl+Shift+X` to open the **Advanced Options**
  - ![](https://raw.githubusercontent.com/ajumalp/General/master/Web%20Server%20On%20RPI/Images/rpi-imager-advance-options.png)
  - Here you can set your hostname, enable SSH, WiFi credentials [don't forget to set WiFi country] and local settings also 
+ - > **Please note**: I set password as **raspberry**, so will be using this password throughout this document 
  - Choose your SD Card and hit **Write** button to upload the OS to SD Card
  - Once the OS is uploaded, your SD Card will be removed automatically 
  - Close the Imager software 
