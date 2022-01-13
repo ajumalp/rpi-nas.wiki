@@ -11,3 +11,6 @@
 ```
 sudo apt update && sudo apt -y upgrade
 ``` 
+
+|[Pre](https://github.com/ajumalp/rpi-nas/wiki/Find-Raspberry-Pi-IP-Address)|[Next](https://github.com/ajumalp/rpi-nas/wiki/Install-Apache-Server-on-Raspberry-Pi)|
+|-|-|
