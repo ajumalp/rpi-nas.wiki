@@ -14,6 +14,7 @@
 1. [**Install Samba Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-Samba-Server-on-Raspberry-Pi)
 1. [**Mount USB Flash Disk**](https://github.com/ajumalp/rpi-nas/wiki/Mount-USB-Flash-Disk-On-Raspberry-Pi)
 1. [**Install SVN Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-SVN-Server)
+1. [**Install MQTT Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-MQTT-Server)
 
 ***
 
