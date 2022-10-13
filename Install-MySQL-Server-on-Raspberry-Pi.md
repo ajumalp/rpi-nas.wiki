@@ -28,4 +28,4 @@ Then add below line at the end or if `bind-address` already exists, then change 
 ```
 bind-address = 0.0.0.0
 ```
-Now save the file [Ctrl+X]
+Now save the file `Ctrl+X`
