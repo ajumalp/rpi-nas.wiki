@@ -15,6 +15,7 @@
 1. [**Mount USB Flash Disk**](https://github.com/ajumalp/rpi-nas/wiki/Mount-USB-Flash-Disk-On-Raspberry-Pi)
 1. [**Install SVN Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-SVN-Server)
 1. [**Install MQTT Server**](https://github.com/ajumalp/rpi-nas/wiki/Install-MQTT-Server)
+1. [**Working with zip/compressed files**](https://github.com/ajumalp/rpi-nas/wiki/Working-with-zip-compressed-files)
 
 ***
 
